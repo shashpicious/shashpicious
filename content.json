@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "name": "Shashi Kumar",
+    "role": "Product Designer, Builder, and Creator",
+    "title": "Shashi Kumar, Product Designer & Builder",
+    "description": "Product designer and builder. Currently leading design at Amber while building products, datasets, tools, and AI-powered design infrastructure.",
+    "url": "https://shashikumar.com",
+    "location": "Pune, India"
+  },
+  "hero": {
+    "name": "Shashi Kumar",
+    "tagline": "Product Designer, Builder, and Creator.",
+    "intro": "Currently leading design at Amber while building products, datasets, tools, and AI-powered design infrastructure."
+  },
+  "links": {
+    "x": "https://x.com/shashpicious_",
+    "linkedin": "https://www.linkedin.com/in/shashux/",
+    "github": "https://github.com/shashpicious",
+    "email": "shashi.k@amberstudent.com"
+  },
+  "about": [
+    "I'm a product designer with 3+ years of experience, currently a Senior Product Designer at Amber. Before this I worked at BetterPlace on goBetter, and interned in product design at AbleJobs.",
+    "My path into design wasn't the obvious one. I studied Journalism and Mass Communication, failed NEET, and took the long way around, teaching myself design and learning to build by shipping. That non-traditional route is the whole point: I care more about what gets made than the title attached to it.",
+    "Outside of work I build products and communities: App Store datasets, icon and screenshot libraries, developer tools, and design infrastructure. I'm most interested in where design meets AI, design systems, developer tooling, and the kind of independent internet products that one person can actually ship."
+  ],
+  "projects": [
+    {
+      "title": "Screenshots Club",
+      "url": "https://screenshotsclub.xyz",
+      "summary": "The largest App Store screenshot library on the internet.",
+      "points": [
+        "3.5M+ screenshots",
+        "Built the scraping infrastructure and IP rotation systems",
+        "Search and discovery tooling",
+        "Made for designers researching patterns at scale"
+      ]
+    },
+    {
+      "title": "Icons Club",
+      "url": "https://iconsclub.xyz",
+      "summary": "500,000+ app icons searchable in one place.",
+      "points": [
+        "The largest icon repository of its kind",
+        "Free API access",
+        "Built to democratize design resources"
+      ]
+    },
+    {
+      "title": "UI Radar",
+      "url": "https://github.com/shashpicious/UI-Radar",
+      "summary": "Chrome extension + backend design QA platform.",
+      "points": [
+        "Compares Figma specs against live websites",
+        "Property-level analysis, not screenshot diffing",
+        "Generates implementation reports automatically"
+      ]
+    },
+    {
+      "title": "Cult Designers of Pune",
+      "url": "",
+      "summary": "A design community built from scratch.",
+      "points": [
+        "400+ designers",
+        "Offline events and knowledge sharing",
+        "Networking across the local design scene"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "title": "we’re not really “designing” anymore, just switching contexts trying not to get left behind",
+      "url": "https://x.com/shashpicious_/status/2039952956863439263",
+      "date": "Apr 2026"
+    },
+    {
+      "title": "i think coding is slowly killing my design taste",
+      "url": "https://x.com/shashpicious_/status/2038504244027007277",
+      "date": "Mar 2026"
+    },
+    {
+      "title": "if your designer friend isn’t talking about the terminal, tokens, and shipping from Cursor…",
+      "url": "https://x.com/shashpicious_/status/2028343609452564812",
+      "date": "Mar 2026"
+    },
+    {
+      "title": "designers are confused right now, the old workflows are fading and there’s no clear new one",
+      "url": "https://x.com/shashpicious_/status/2025793607123530034",
+      "date": "Feb 2026"
+    },
+    {
+      "title": "figma already has the cleanest input any code-gen tool could ever need",
+      "url": "https://x.com/shashpicious_/status/2018907084117746144",
+      "date": "Feb 2026"
+    },
+    {
+      "title": "design has never been a stable job, it’s always been about adapting",
+      "url": "https://x.com/shashpicious_/status/2016841007799951679",
+      "date": "Jan 2026"
+    },
+    {
+      "title": "designers in 2026 fall into three types",
+      "url": "https://x.com/shashpicious_/status/2014965208599691771",
+      "date": "Jan 2026"
+    },
+    { "title": "Building Design Intelligence", "url": "", "date": "" },
+    { "title": "AI-Native Design Workflows", "url": "", "date": "" },
+    { "title": "What I Learned From Building Massive Design Datasets", "url": "", "date": "" },
+    { "title": "Why Designers Should Learn To Build", "url": "", "date": "" }
+  ],
+  "experience": [
+    {
+      "company": "Amber",
+      "role": "Senior Product Designer",
+      "period": "Present",
+      "description": "Leading design across Amber's products, from student housing surfaces to internal tooling and design systems, while building AI-powered design infrastructure on the side."
+    },
+    {
+      "company": "BetterPlace / goBetter",
+      "role": "Product Designer",
+      "period": "Previously",
+      "description": "Designed product experiences for India's largest workforce management platform, working on goBetter's offerings for blue- and grey-collar workers."
+    },
+    {
+      "company": "AbleJobs",
+      "role": "Product Design Intern",
+      "period": "Earlier",
+      "description": "First design role, working on product surfaces for a job-readiness and placement platform, learning to ship inside a fast-moving team."
+    }
+  ],
+  "philosophy": [
+    "Design is becoming a data problem.",
+    "AI raises the quality bar. It doesn't lower it.",
+    "Designers should build.",
+    "Distribution matters as much as craftsmanship.",
+    "Great products come from a deep understanding of users and systems."
+  ],
+  "now": [
+    "Building AI-powered design infrastructure",
+    "Growing Screenshots Club",
+    "Growing Icons Club",
+    "Exploring MCPs and design intelligence systems",
+    "Writing more online"
+  ],
+  "footer": {
+    "note": "Made in Pune."
+  }
+}
