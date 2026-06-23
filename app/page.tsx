@@ -68,13 +68,15 @@ export default function Page() {
     <main className="mx-auto max-w-[36.375rem] px-6 py-20 sm:py-24">
       {/* Hero */}
       <header>
-        <h1 className="text-[1.1875rem] font-semibold tracking-tight text-ink">
+        <h1 className="text-[1.5rem] font-semibold leading-tight tracking-tight text-ink">
           {hero.name}
         </h1>
-        <p className="mt-1.5 font-serif text-[1.125rem] italic text-ink">
+        <p className="mt-2 font-serif text-[1.1875rem] italic text-ink">
           {hero.tagline}
         </p>
-        <p className="mt-4 text-muted">{hero.intro}</p>
+        <p className="mt-4 max-w-[34ch] text-[1.0625rem] text-muted sm:max-w-none">
+          {hero.intro}
+        </p>
 
         <nav className="mt-6 flex flex-wrap gap-x-5 gap-y-1.5 text-[0.9375rem]">
           {social.map((s) => (

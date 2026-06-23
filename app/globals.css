@@ -15,9 +15,6 @@
 }
 
 html {
-  /* Scale the whole site up from benji's 16px base — everything is sized in
-     rem, so this enlarges type and spacing proportionally. */
-  font-size: 112.5%;
   color-scheme: light;
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
