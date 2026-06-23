@@ -12,6 +12,9 @@
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-serif: var(--font-newsreader), ui-serif, Georgia, "Times New Roman",
     serif;
+  /* benji.org's --font-code: a system mono stack, used for small labels/meta. */
+  --font-mono: "SF Mono", "SFMono-Regular", "Consolas", "Liberation Mono", Menlo,
+    Courier, monospace;
 }
 
 html {

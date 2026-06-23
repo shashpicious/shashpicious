@@ -7,7 +7,7 @@ const { hero, links, about, projects, writing, experience, philosophy, now, foot
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="mb-4 text-[0.75rem] font-medium uppercase tracking-[0.16em] text-faint">
+    <h2 className="mb-4 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-muted">
       {children}
     </h2>
   );
@@ -74,7 +74,7 @@ export default function Page() {
         <p className="mt-2 font-serif text-[1.1875rem] italic text-ink">
           {hero.tagline}
         </p>
-        <p className="mt-4 max-w-[34ch] text-[1.0625rem] text-muted sm:max-w-none">
+        <p className="mt-4 max-w-[34ch] text-[1.0625rem] text-ink sm:max-w-none">
           {hero.intro}
         </p>
 
@@ -108,7 +108,7 @@ export default function Page() {
                       href={p.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="shrink-0 text-[0.875rem] text-faint transition-colors hover:text-ink"
+                      className="shrink-0 font-mono text-[0.8125rem] text-muted transition-colors hover:text-ink"
                     >
                       {ctaLabel(p.url)} &rarr;
                     </a>
@@ -135,11 +135,11 @@ export default function Page() {
                   {w.url ? <OutLink href={w.url}>{w.title}</OutLink> : w.title}
                 </span>
                 {w.date ? (
-                  <span className="shrink-0 text-[0.8125rem] tabular-nums text-faint">
+                  <span className="shrink-0 font-mono text-[0.8125rem] tabular-nums text-muted">
                     {w.date}
                   </span>
                 ) : (
-                  <span className="shrink-0 text-[0.6875rem] uppercase tracking-wider text-faint">
+                  <span className="shrink-0 font-mono text-[0.6875rem] uppercase tracking-wider text-muted">
                     Soon
                   </span>
                 )}
@@ -150,7 +150,7 @@ export default function Page() {
 
         {/* About */}
         <Section label="About">
-          <div className="space-y-4 text-muted">
+          <div className="space-y-4 text-ink">
             {about.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
@@ -164,12 +164,12 @@ export default function Page() {
               <li key={e.company}>
                 <div className="flex items-baseline justify-between gap-4">
                   <h3 className="font-semibold text-ink">{e.company}</h3>
-                  <span className="shrink-0 text-[0.8125rem] text-faint">
+                  <span className="shrink-0 font-mono text-[0.8125rem] text-muted">
                     {e.period}
                   </span>
                 </div>
                 <p className="text-[0.9375rem] text-muted">{e.role}</p>
-                <p className="mt-1.5 text-muted">{e.description}</p>
+                <p className="mt-1.5 text-ink">{e.description}</p>
               </li>
             ))}
           </ul>
@@ -177,7 +177,7 @@ export default function Page() {
 
         {/* Philosophy */}
         <Section label="Philosophy">
-          <ul className="space-y-2 text-muted">
+          <ul className="space-y-2 text-ink">
             {philosophy.map((line, i) => (
               <li key={i}>{line}</li>
             ))}
@@ -186,7 +186,7 @@ export default function Page() {
 
         {/* Now */}
         <Section label="Now">
-          <ul className="space-y-2 text-muted">
+          <ul className="space-y-2 text-ink">
             {now.map((line, i) => (
               <li key={i}>{line}</li>
             ))}
