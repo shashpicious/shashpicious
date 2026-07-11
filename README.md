@@ -32,6 +32,6 @@ i design products by day and build design infrastructure at night: datasets, lib
 
 ### elsewhere
 
-[shashiwork.vercel.app](https://shashiwork.vercel.app) · [x/@shashpicious_](https://x.com/shashpicious_) · [linkedin](https://www.linkedin.com/in/shashux/) · [png.shashi@gmail.com](mailto:png.shashi@gmail.com)
+[x/@shashpicious_](https://x.com/shashpicious_) · [linkedin](https://www.linkedin.com/in/shashux/) · [png.shashi@gmail.com](mailto:png.shashi@gmail.com)
 
 <sub>this repo is also my personal site — a text-first next.js app where everything lives in one <a href="content.json">content.json</a>. dev notes in <a href="docs/DEVELOPMENT.md">docs/DEVELOPMENT.md</a>.</sub>
