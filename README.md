@@ -1,59 +1,37 @@
-# shashikumar.com
+# shashi kumar
 
-A minimal, fast, text-first personal site. Next.js (App Router) + Tailwind CSS v4.
-Inspired by benji.org / paulgraham.com — typography does the work, monochrome
-palette, no unnecessary animation. Light/dark follows the system preference.
+**product designer & builder** — pune, india
 
-## Editing the site
+i design products by day and build design infrastructure at night: datasets, libraries, tools, and ai-powered things one person can actually ship. i studied journalism, failed my way out of medicine, and took the long route into design — which is the whole point. i care more about what gets made than the title attached to it.
 
-**Everything lives in one file: [`content.json`](./content.json).**
+> design is becoming a data problem.
 
-Change copy, links, projects, experience, writing, philosophy, and the "Now"
-list there — no component edits needed. A few notes:
+### building
 
-- `meta.url` is used for canonical URL, sitemap, robots, and the social card.
-  Set it to your real domain.
-- A project or writing entry with an empty `"url": ""` renders as plain text
-  (writing entries also get a "Soon" tag). Add a URL to make it a link.
-- `links` drives both the hero and footer link rows, plus the SEO `sameAs`.
+|  |  |
+| --- | --- |
+| **[screenshots club](https://screenshotsclub.xyz)** | the largest app store screenshot library on the internet — 3.5M+ screenshots, made for designers researching patterns at scale |
+| **[icons club](https://iconsclub.xyz)** | 500,000+ app icons, searchable in one place — free api, plus an mcp server so ai agents can search it too |
+| **[ui radar](https://github.com/shashpicious/UI-Radar)** | chrome extension that diffs figma specs against the live site, property by property |
+| **cult designers of pune** | a design community built from scratch |
 
-## Develop
+`typescript` · `react` · `next` · `tailwind` · `vite` · `supabase` · `figma`
 
-```bash
-npm install
-npm run dev      # http://localhost:3000
-```
+### now
 
-## Build
+- building ai-powered design infrastructure
+- growing screenshots club and icons club
+- exploring mcps and design intelligence systems
+- writing more online
 
-```bash
-npm run build && npm start
-```
+### things i believe
 
-## Deploy to Vercel
+- ai raises the quality bar. it doesn't lower it.
+- designers should build.
+- distribution matters as much as craftsmanship.
 
-Push to GitHub and import the repo at [vercel.com/new](https://vercel.com/new),
-or:
+### elsewhere
 
-```bash
-npm i -g vercel
-vercel        # preview
-vercel --prod # production
-```
+[shashiwork.vercel.app](https://shashiwork.vercel.app) · [x/@shashpicious_](https://x.com/shashpicious_) · [linkedin](https://www.linkedin.com/in/shashux/) · [png.shashi@gmail.com](mailto:png.shashi@gmail.com)
 
-Framework preset, build command, and output are auto-detected — no config
-needed. Set your domain in `content.json` (`meta.url`) before going live.
-
-## SEO
-
-- Per-page metadata, Open Graph + Twitter card (`app/layout.tsx`)
-- Auto-generated `sitemap.xml` and `robots.txt`
-- `Person` JSON-LD structured data
-- Dynamically rendered Open Graph image (`app/opengraph-image.tsx`)
-
-## A note on the placeholders to verify
-
-- `links.linkedin` is a best guess — confirm the handle.
-- `links.email` is the Amber work address — swap for a personal one if you'd
-  rather not use it publicly.
-- Writing entries are placeholders with no URLs yet.
+<sub>this repo is also my personal site — a text-first next.js app where everything lives in one <a href="content.json">content.json</a>. dev notes in <a href="docs/DEVELOPMENT.md">docs/DEVELOPMENT.md</a>.</sub>
